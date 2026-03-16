@@ -1,0 +1,30 @@
+# 前端依赖
+frontend/node_modules/
+frontend/.env
+frontend/.env.local
+frontend/dist/
+
+# Go 编译文件（可选）
+go-backend/go.sum
+go-backend/go.mod
+# 如果 Go 有编译输出，也可以忽略
+*.exe
+*.out
+
+# Python 虚拟环境
+python-service/venv/
+python-service/__pycache__/
+python-service/.env
+# Python 模型文件很大，建议不提交（可选）
+python-service/models/llama-model/*.gguf
+python-service/models/qwen/*.gguf
+python-service/models/sd-model/*.safetensors
+
+# 编辑器
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
